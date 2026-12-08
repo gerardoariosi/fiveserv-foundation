@@ -13,3 +13,4 @@
 - [x] Refresh cleaning to the bathroom service-page layout, preserve quote-only pricing and links, and expand search keywords and the ten FAQ topics.
 - [x] Verify cleaning desktop/mobile, single FAQPage and service/entity schemas, placeholders, and quote navigation without publishing.
 - [x] Rebuild renovations to the bathroom service-page layout with quote-only pricing, ten new FAQs, and descriptive placeholders; verified desktop/mobile and schemas without publishing.
+- [x] Rebuild residential to the bathroom service-page layout for homeowners with quote-only pricing, ten new FAQs, and descriptive placeholders; verify desktop/mobile and schemas without publishing.

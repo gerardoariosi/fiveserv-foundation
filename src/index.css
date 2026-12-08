@@ -361,3 +361,12 @@ body { -webkit-font-smoothing: antialiased; }
   .renovations-page .br-card:hover { transform: none; }
   .renovations-page .reveal { opacity: 1; transform: none; transition: none; }
 }
+.residential-page { --brand-gold: 50.5882352941 100% 50%; --brand-black: 0 0% 10.1960784314%; }
+.residential-page h1, .residential-page h2, .residential-page h3 { letter-spacing: 0; }
+.residential-page .br-card { transition: transform 300ms ease, box-shadow 300ms ease; }
+.residential-page .br-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-gold); }
+@media (prefers-reduced-motion: reduce) {
+  .residential-page .br-card { transition: none; }
+  .residential-page .br-card:hover { transform: none; }
+  .residential-page .reveal { opacity: 1; transform: none; transition: none; }
+}
