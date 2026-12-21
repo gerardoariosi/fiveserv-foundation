@@ -14,3 +14,5 @@
 - [x] Verify cleaning desktop/mobile, single FAQPage and service/entity schemas, placeholders, and quote navigation without publishing.
 - [x] Rebuild renovations to the bathroom service-page layout with quote-only pricing, ten new FAQs, and descriptive placeholders; verified desktop/mobile and schemas without publishing.
 - [x] Rebuild residential to the bathroom service-page layout for homeowners with quote-only pricing, ten new FAQs, and descriptive placeholders; verify desktop/mobile and schemas without publishing.
+- [x] Rebuild plumbing to the current service-page design with local SEO data, honest 2026 market ranges, six service cards, cost factors, descriptive placeholders, and ten page-local FAQs.
+- [x] Verify plumbing desktop/mobile, metadata, internal links, service and FAQ schemas, FAQ parity, and final CTA without publishing.
